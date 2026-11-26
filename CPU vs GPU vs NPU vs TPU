@@ -1,0 +1,33 @@
+# Assignment: Comparison of CPU, GPU, NPU, and TPU
+
+## Introduction
+
+A processor is an important component of a computer that performs calculations and executes instructions. Different types of processors are designed to perform specific tasks efficiently. CPU, GPU, NPU, and TPU are four important types of processors used in modern computing systems. Each has its own features, functions, and applications.
+
+## 1. CPU (Central Processing Unit)
+
+The CPU is commonly known as the brain of a computer. It executes instructions, performs calculations, and controls the overall operations of a computer. It is designed to handle a wide variety of tasks, including running applications, managing files, and operating the system.
+
+**Main Function:** Handles general-purpose computing tasks and controls computer operations.
+
+## 2. GPU (Graphics Processing Unit)
+
+The GPU is a specialized processor mainly designed to process graphics, images, and videos. Unlike a CPU, it can perform many calculations simultaneously, making it useful for tasks that require parallel processing. It is commonly used in gaming, video editing, animation, and artificial intelligence.
+
+**Main Function:** Processes graphics and performs parallel computations.
+
+## 3. NPU (Neural Processing Unit)
+
+The NPU is a specialized processor designed to accelerate artificial intelligence (AI) and machine learning tasks. It helps devices perform AI operations efficiently, such as image recognition, voice recognition, and language processing. NPUs are increasingly being used in modern smartphones and laptops.
+
+**Main Function:** Accelerates artificial intelligence and neural network operations.
+
+## 4. TPU (Tensor Processing Unit)
+
+The TPU is a specialized processor developed by Google to accelerate machine learning and artificial intelligence workloads. It is designed to perform large numbers of mathematical operations involving tensors. TPUs are mainly used in deep learning, AI research, and large-scale machine learning applications.
+
+**Main Function:** Accelerates tensor calculations and machine learning operations.
+
+## Conclusion
+
+CPU, GPU, NPU, and TPU are different types of processors designed for different computing purposes. The CPU handles general-purpose tasks, the GPU focuses on graphics and parallel processing, the NPU specializes in AI operations, and the TPU accelerates large-scale machine learning computations. Each processor plays an important role in improving the performance and efficiency of modern computing systems.
